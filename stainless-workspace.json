@@ -1,0 +1,5 @@
+{
+  "project": "pet-store-with-docs",
+  "openapi_spec": "openapi.yml",
+  "stainless_config": "stainless.yml"
+}
